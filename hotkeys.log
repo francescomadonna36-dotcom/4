@@ -1,0 +1,89 @@
+7327515 init F1=1 INSERT=1 END=1 llhook=1 rawinput=1
+7327515 aim: held=0 key=0x02 menu=0 focused=1 cam=0 n=0 age=7327515 keydown=0
+7328046 aim: held=0 key=0x02 menu=0 focused=1 cam=0 n=0 age=7328054 keydown=0
+7328359 key id=1 src=hook act (age=7328359)
+7328359 INSERT menu=open
+7328359 key id=1 src=raw held, ignored
+7328390 key id=1 src=poll held, ignored
+7328593 aim: held=0 key=0x02 menu=1 focused=1 cam=0 n=0 age=7328592 keydown=0
+7329125 aim: held=0 key=0x02 menu=1 focused=1 cam=0 n=0 age=7329127 keydown=0
+7329640 key id=1 src=hook act (age=1250)
+7329640 INSERT menu=closed
+7329640 key id=1 src=raw held, ignored
+7329656 key id=1 src=poll held, ignored
+7329656 aim: held=0 key=0x02 menu=0 focused=1 cam=0 n=0 age=7329662 keydown=0
+7330187 aim: held=0 key=0x02 menu=0 focused=1 cam=0 n=0 age=7330199 keydown=0
+7330734 aim: held=0 key=0x02 menu=0 focused=1 cam=0 n=0 age=7330734 keydown=0
+7331265 aim: held=0 key=0x02 menu=0 focused=1 cam=0 n=0 age=7331269 keydown=0
+7331796 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7331806 keydown=0
+7332343 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7332345 keydown=0
+7332875 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7332882 keydown=0
+7333421 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7333420 keydown=0
+7333953 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7333959 keydown=0
+7334500 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7334498 keydown=0
+7335031 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7335037 keydown=0
+7335562 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7335574 keydown=0
+7336109 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7336114 keydown=0
+7336640 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7336651 keydown=0
+7337187 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7337188 keydown=0
+7337718 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7337725 keydown=0
+7338265 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7338263 keydown=0
+7338796 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7338799 keydown=0
+7339328 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7339335 keydown=0
+7339875 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7339873 keydown=0
+7340406 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7340410 keydown=0
+7340937 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7340948 keydown=0
+7341484 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7341488 keydown=0
+7342015 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7342027 keydown=0
+7342562 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7342566 keydown=0
+7343093 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7343104 keydown=0
+7343640 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7343642 keydown=0
+7344171 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7344179 keydown=0
+7344718 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7344718 keydown=0
+7345250 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7345256 keydown=0
+7345781 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7345794 keydown=0
+7346328 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7346331 keydown=0
+7346859 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7346868 keydown=0
+7347406 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7347405 keydown=0
+7347937 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7347945 keydown=0
+7348484 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7348484 keydown=0
+7349015 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7349023 keydown=0
+7349562 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7349562 keydown=0
+7350093 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7350100 keydown=0
+7350625 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7350638 keydown=0
+7351171 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7351173 keydown=0
+7351703 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7351709 keydown=0
+7352234 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7352246 keydown=0
+7352781 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7352781 keydown=0
+7353312 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7353315 keydown=0
+7353843 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7353852 keydown=0
+7354390 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7354388 keydown=0
+7354921 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7354928 keydown=0
+7355453 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7355466 keydown=0
+7356000 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7356003 keydown=0
+7356531 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7356539 keydown=0
+7357078 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7357077 keydown=0
+7357609 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7357614 keydown=0
+7358140 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7358153 keydown=0
+7358687 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7358692 keydown=0
+7359218 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7359230 keydown=0
+7359765 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7359768 keydown=0
+7360296 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7360306 keydown=0
+7360843 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7360845 keydown=0
+7361375 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7361382 keydown=0
+7361906 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7361918 keydown=0
+7362453 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7362456 keydown=0
+7362984 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7362996 keydown=0
+7363531 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7363535 keydown=0
+7364062 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7364074 keydown=0
+7364609 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7364612 keydown=0
+7365140 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7365150 keydown=0
+7365687 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7365689 keydown=0
+7366218 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7366228 keydown=0
+7366765 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7366766 keydown=0
+7367296 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7367304 keydown=0
+7367843 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7367842 keydown=0
+7368375 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7368379 keydown=0
+7368906 aim: held=0 key=0x02 menu=0 focused=0 cam=0 n=0 age=7368918 keydown=0
+7369109 key id=3 src=hook act (age=7369109)
+7369109 END quit
